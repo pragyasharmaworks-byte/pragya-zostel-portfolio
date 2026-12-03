@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pragya Sharma × Zostel</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<meta property="og:image" content="https://pragyasharmaworks-byte.github.io/pragya-zostel-portfolio/thumb.jpg">
+<meta property="og:url" content="https://pragyasharmaworks-byte.github.io/pragya-zostel-portfolio/">
+<meta property="og:title" content="Pragya Sharma × Zostel">
+<meta property="og:description" content="The content playbook and strategy behind Zostel's social media, 2023–2026.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Zostel content playbook, 2023–2026: every category of Instagram and LinkedIn content Pragya Sharma planned and made, with the posts to play.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat+Brush&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: banded playbook scroll in the Behance palette. Each content category = a short header
+   (playbook line, numbers, my role) + one long rail of posts that play in place. */
+:root{
+  --ink:#141210; --ink-2:#1f1c19; --ink-3:#2b2724;
+  --orange:#F25C1F; --cream:#FFF3E6; --paper:#FFFAF3; --amber:#F7A21B; --li:#0965C2;
+  --on-ink:#FFF3E6; --on-ink-2:#CDBFB0; --on-cream:#141210; --on-cream-2:#5E5248;
+  --line-ink:rgba(255,243,230,.14); --line-cream:rgba(20,18,16,.12);
+  --display:"Anton","Impact","Arial Narrow Bold",sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --hand:"Caveat Brush","Comic Sans MS","Segoe Print",cursive;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+html{scroll-behavior:smooth; scroll-padding-top:80px}
+body{margin:0; background:var(--ink); color:var(--on-ink); font-family:var(--body); font-size:16px; line-height:1.5; -webkit-font-smoothing:antialiased}
+body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:60; background:var(--ink)}
+img{max-width:100%; display:block}
+a{color:inherit}
+h1,h2,h3{margin:0; text-wrap:balance}
+p{margin:0}
+button{font:inherit; color:inherit}
+:focus-visible{outline:3px solid var(--amber); outline-offset:3px; border-radius:6px}
+.wrap{max-width:1240px; margin:0 auto; padding-left:max(16px, env(safe-area-inset-left,0px)); padding-right:max(16px, env(safe-area-inset-right,0px))}
+.band{padding-block:clamp(56px, 7vw, 96px)}
+.band--ink{background:var(--ink); color:var(--on-ink)}
+.band--cream{background:var(--cream); color:var(--on-cream)}
+.band--orange{background:var(--orange); color:var(--ink)}
+.band--li{background:#0b1a2e; color:var(--on-ink)}
+
+.eyebrow{display:inline-flex; align-items:center; gap:8px; font-size:12px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--orange)}
+.band--orange .eyebrow{color:var(--ink)}
+.band--li .eyebrow{color:#6FB1F5}
+.spark{width:20px; height:20px; flex:none}
+.h2{font-family:var(--display); font-weight:400; text-transform:uppercase; font-size:clamp(46px, 7.4vw, 96px); line-height:.92}
+.h2 .alt{color:var(--orange)}
+.band--orange .h2 .alt{color:var(--paper)}
+.band--li .h2 .alt{color:#6FB1F5}
+.hand{font-family:var(--hand)}
+.lede{font-size:17px; max-width:56ch; color:var(--on-ink-2)}
+.band--cream .lede{color:var(--on-cream-2)}
+.band--orange .lede{color:rgba(20,18,16,.8)}
+.sec-head{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.8fr); gap:28px; align-items:end; margin-bottom:clamp(28px, 4vw, 44px)}
+@media (max-width:860px){.sec-head{grid-template-columns:1fr; gap:14px}}
+
+/* nav */
+.nav{position:sticky; top:env(safe-area-inset-top,0px); z-index:50; padding-block:12px; pointer-events:none}
+.nav .wrap{display:flex; align-items:center; justify-content:space-between; gap:12px}
+.brand{pointer-events:auto; display:flex; align-items:center; gap:10px; text-decoration:none; background:rgba(20,18,16,.8); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); padding:8px 14px 8px 10px; border-radius:999px; border:1px solid var(--line-ink)}
+.brand i{width:24px; height:24px; border-radius:50%; background:var(--orange); display:grid; place-items:center}
+.brand span{font-weight:700; font-size:14px; color:var(--on-ink)}
+.brand em{font-style:normal; color:var(--orange)}
+.pill-nav{pointer-events:auto; display:flex; gap:2px; background:rgba(255,250,243,.93); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); padding:5px; border-radius:999px; border:1px solid var(--line-cream); overflow-x:auto; scrollbar-width:none; max-width:100%}
+.pill-nav::-webkit-scrollbar{display:none}
+.pill-nav a{color:var(--ink); text-decoration:none; font-size:13.5px; font-weight:500; padding:8px 13px; border-radius:999px; white-space:nowrap}
+.pill-nav a:hover{background:rgba(242,92,31,.12)}
+.cta-pill{pointer-events:auto; display:inline-flex; align-items:center; gap:8px; text-decoration:none; background:var(--orange); color:var(--ink); font-weight:700; font-size:14px; padding:11px 18px; border-radius:999px}
+.cta-pill:hover{background:var(--amber)}
+.cta-pill svg{width:15px; height:15px}
+@media (max-width:1000px){.nav .cta-pill{display:none}}
+@media (max-width:640px){.brand{display:none} .nav .wrap{justify-content:center}}
+
+/* hero */
+.hero{position:relative; overflow:hidden; background:var(--ink); margin-top:-64px; padding-top:calc(64px + clamp(40px, 6vw, 80px)); padding-bottom:clamp(48px, 6vw, 80px)}
+.hero::before{content:""; position:absolute; right:-10%; top:-20%; width:70vw; height:70vw; max-width:900px; max-height:900px; background:radial-gradient(closest-side, rgba(242,92,31,.26), rgba(242,92,31,0)); pointer-events:none}
+.hero__grid{position:relative; z-index:1; display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr); gap:clamp(24px,4vw,56px); align-items:center}
+@media (max-width:920px){.hero__grid{grid-template-columns:1fr}}
+.tagline{display:inline-flex; align-items:center; gap:10px; padding:8px 14px; border-radius:999px; background:var(--ink-3); border:1px solid var(--line-ink); font-size:12px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--amber)}
+.tagline i{width:7px; height:7px; border-radius:50%; background:var(--orange)}
+.hero h1{margin-top:20px; font-family:var(--display); font-weight:400; text-transform:uppercase; font-size:clamp(62px, 11vw, 160px); line-height:.92}
+.hero h1 b{font-weight:400; color:var(--orange)}
+.hero__script{margin-top:12px; font-family:var(--hand); font-size:clamp(26px, 3.2vw, 38px); color:var(--amber); line-height:1.1}
+.hero__intro{margin-top:20px; max-width:52ch; color:var(--on-ink-2); font-size:17px}
+.hero__phones{position:relative; height:clamp(380px, 40vw, 520px)}
+.hero__phones .card{position:absolute; width:clamp(140px, 14vw, 196px)}
+.hero__phones .card:nth-child(1){left:2%; top:12%; transform:rotate(-7deg)}
+.hero__phones .card:nth-child(2){left:33%; top:0; z-index:2}
+.hero__phones .card:nth-child(3){right:0; top:16%; transform:rotate(6deg)}
+.hero__phones .card__meta{display:none}
+@media (max-width:920px){.hero__phones{height:auto; display:flex; gap:10px; justify-content:center} .hero__phones .card{position:relative; inset:auto; transform:none !important; width:31%; max-width:180px}}
+.annot{position:absolute; left:4%; bottom:0; display:flex; align-items:center; gap:8px; color:var(--amber); font-family:var(--hand); font-size:23px}
+.annot svg{width:54px; height:32px}
+@media (max-width:920px){.annot{display:none}}
+.stats{margin-top:clamp(36px,5vw,60px); display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); max-width:900px; border-top:1px solid var(--line-ink); position:relative; z-index:1}
+.stat{padding:20px 18px 0 0}
+.stat + .stat{padding-left:18px; border-left:1px solid var(--line-ink)}
+.stat b{display:block; font-family:var(--display); font-weight:400; font-size:clamp(34px, 4.2vw, 54px); line-height:1; font-variant-numeric:tabular-nums}
+.stat span{display:block; margin-top:6px; font-size:13.5px; color:var(--on-ink-2)}
+@media (max-width:560px){.stats{grid-template-columns:1fr} .stat + .stat{padding-left:0; border-left:0; border-top:1px solid var(--line-ink); margin-top:14px}}
+
+/* role box */
+.rolebox{display:grid; gap:22px}
+.rolebox ul{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:12px}
+@media (max-width:860px){.rolebox ul{grid-template-columns:repeat(2, minmax(0,1fr))}}
+@media (max-width:480px){.rolebox ul{grid-template-columns:1fr}}
+.rolebox li{background:var(--paper); border:1px solid var(--line-cream); border-radius:18px; padding:18px 20px; font-family:var(--display); font-size:clamp(22px, 2.4vw, 30px); line-height:1.05; text-transform:uppercase}
+.rolebox li span{display:block; font-family:var(--body); text-transform:none; font-size:13px; font-weight:600; color:var(--orange); margin-bottom:6px; letter-spacing:.04em}
+.rolebox p{font-family:var(--hand); font-size:clamp(24px, 2.8vw, 32px); color:var(--on-cream)}
+.rolebox p b{font-weight:400; color:var(--orange)}
+
+/* two campaigns side by side */
+.split{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:0}
+.split > .half{min-width:0; padding-right:clamp(16px, 2.4vw, 32px)}
+.split > .half + .half{padding-right:0; padding-left:clamp(16px, 2.4vw, 32px); border-left:1px solid var(--line-ink)}
+.split .play__head{grid-template-columns:1fr; gap:12px}
+.split h3{font-size:clamp(32px, 3.6vw, 48px)}
+@media (max-width:900px){.split{grid-template-columns:1fr; gap:28px} .split > .half, .split > .half + .half{padding:0; border-left:0}}
+.plan{display:grid; gap:14px; margin-bottom:18px}
+.plan button{display:grid; gap:7px; border:0; padding:0; background:none; cursor:zoom-in; text-align:left; color:var(--on-ink-2); font-size:12.5px; font-weight:600}
+.plan img{width:100%; height:auto; border-radius:14px; border:1px solid var(--line-ink); transition:transform .3s ease}
+.plan button:hover img{transform:scale(1.01)}
+.concl{margin-top:28px; padding:clamp(24px,3vw,36px); border-radius:24px; background:var(--orange); color:var(--ink)}
+.concl small{display:block; font-size:12px; font-weight:700; letter-spacing:.16em; text-transform:uppercase}
+.concl p{margin-top:8px; font-family:var(--display); text-transform:uppercase; font-size:clamp(30px, 4vw, 52px); line-height:1}
+
+/* role */
+.roles{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px}
+@media (max-width:860px){.roles{grid-template-columns:1fr}}
+.role{background:var(--paper); border:1px solid var(--line-cream); border-radius:22px; padding:22px; display:grid; gap:14px; align-content:start}
+.role h3{font-family:var(--display); font-weight:400; font-size:32px; line-height:1; text-transform:uppercase}
+.role--led h3{color:var(--orange)}
+.role ul{list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:7px}
+.role li{font-size:13.5px; font-weight:600; padding:6px 11px; border-radius:999px; background:rgba(20,18,16,.06)}
+.role--led li{background:var(--orange); color:var(--ink)}
+.role--did li{background:var(--amber); color:var(--ink)}
+
+/* playbook block */
+.play{padding-block:clamp(28px, 3.6vw, 44px); border-top:1px solid var(--line-ink)}
+.band--cream .play{border-top-color:var(--line-cream)}
+.play:first-of-type{border-top:0; padding-top:0}
+.play__head{display:grid; grid-template-columns:minmax(0,1fr) minmax(0, 1fr); gap:clamp(16px,3vw,40px); align-items:end; margin-bottom:20px}
+@media (max-width:900px){.play__head{grid-template-columns:1fr}}
+.play__tag{font-size:11.5px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--amber)}
+.band--cream .play__tag{color:var(--orange)}
+.band--li .play__tag{color:#6FB1F5}
+.play h3{margin-top:6px; font-family:var(--display); font-weight:400; font-size:clamp(36px, 4.6vw, 58px); line-height:.95; text-transform:uppercase}
+.play__line{margin-top:10px; font-size:15.5px; color:var(--on-ink-2); max-width:54ch}
+.band--cream .play__line{color:var(--on-cream-2)}
+.play__side{display:grid; gap:12px; justify-items:start}
+.nums{display:flex; flex-wrap:wrap; gap:8px 24px}
+.nums div{display:grid}
+.nums b{font-family:var(--display); font-weight:400; font-size:clamp(28px, 3vw, 38px); line-height:1; color:var(--orange); font-variant-numeric:tabular-nums}
+.band--li .nums b{color:#6FB1F5}
+.nums span{font-size:12.5px; color:var(--on-ink-2); max-width:20ch}
+.band--cream .nums span{color:var(--on-cream-2)}
+.myrole{display:flex; flex-wrap:wrap; gap:6px; align-items:center; list-style:none; margin:0; padding:0}
+.myrole li{font-size:12.5px; font-weight:600; padding:5px 10px; border-radius:999px; background:var(--ink-3); color:var(--on-ink)}
+.myrole li:first-child{background:transparent; padding-left:0; font-family:var(--hand); font-size:20px; font-weight:400; color:var(--amber)}
+.band--cream .myrole li{background:var(--ink); color:var(--cream)}
+.band--cream .myrole li:first-child{background:transparent; color:var(--orange)}
+.band--li .myrole li{background:rgba(111,177,245,.16)}
+.band--li .myrole li:first-child{background:transparent; color:#6FB1F5}
+
+/* rail */
+.railwrap{position:relative}
+.rail{display:flex; gap:16px; overflow-x:auto; padding:4px 2px 16px; scroll-snap-type:x proximity; align-items:flex-end; scrollbar-width:thin}
+.rail > *{scroll-snap-align:start; flex:none}
+.rail::-webkit-scrollbar{height:8px}
+.rail::-webkit-scrollbar-thumb{background:var(--line-ink); border-radius:8px}
+.band--cream .rail::-webkit-scrollbar-thumb{background:var(--line-cream)}
+.railbtn{position:absolute; top:40%; z-index:3; width:44px; height:44px; border-radius:50%; border:0; cursor:pointer; background:var(--paper); color:var(--ink); box-shadow:0 6px 18px rgba(0,0,0,.35); display:grid; place-items:center}
+.railbtn svg{width:18px; height:18px}
+.railbtn--l{left:-8px} .railbtn--r{right:-8px}
+@media (hover:none), (max-width:700px){.railbtn{display:none}}
+.count{font-size:12.5px; font-weight:600; color:var(--on-ink-2); margin-top:2px}
+.band--cream .count{color:var(--on-cream-2)}
+
+/* card */
+.card{position:relative; display:block; width:190px; text-align:left; border:0; padding:0; background:none; cursor:pointer}
+.card--r{width:172px}
+.card__frame{position:relative; border-radius:18px; overflow:hidden; background:var(--ink-3); border:4px solid #0b0a09; aspect-ratio:4/5; box-shadow:0 14px 30px -16px rgba(0,0,0,.6)}
+.card--r .card__frame{aspect-ratio:9/16; border-radius:22px; border-width:5px}
+.card__frame img{width:100%; height:100%; object-fit:cover; transition:transform .45s ease}
+.card:hover .card__frame img{transform:scale(1.045)}
+.card__frame::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0) 50%, rgba(0,0,0,.8) 100%)}
+.card__badge{position:absolute; z-index:2; top:8px; left:8px; display:inline-flex; align-items:center; gap:5px; padding:3px 8px 3px 6px; border-radius:999px; background:rgba(20,18,16,.75); color:#fff; font-size:10.5px; font-weight:700}
+.card__badge svg{width:12px; height:12px}
+.card__play{position:absolute; z-index:2; left:50%; top:50%; transform:translate(-50%,-50%); width:46px; height:46px; border-radius:50%; background:rgba(255,250,243,.92); display:grid; place-items:center; transition:transform .2s, background .2s}
+.card__play svg{width:17px; height:17px; margin-left:2px; color:var(--ink)}
+.card--car .card__play svg, .card--img .card__play svg{margin-left:0}
+.card:hover .card__play{transform:translate(-50%,-50%) scale(1.08); background:var(--amber)}
+.card__cap{position:absolute; z-index:2; left:10px; right:10px; bottom:10px; color:#fff; font-size:12px; line-height:1.3; font-weight:600; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden}
+.card__meta{margin-top:9px; display:grid; gap:1px}
+.card__fmt{font-size:11.5px; font-weight:600; opacity:.72}
+.card__num{font-family:var(--display); font-size:24px; line-height:1.05; font-variant-numeric:tabular-nums}
+.card__num small{font-family:var(--body); font-size:12px; font-weight:500; opacity:.72; margin-left:5px}
+
+/* community + insights */
+.loop{display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:12px; margin-bottom:26px}
+@media (max-width:900px){.loop{grid-template-columns:repeat(2, minmax(0,1fr))}}
+.step{background:var(--paper); border:1px solid var(--line-cream); border-radius:18px; padding:18px; display:grid; gap:6px; align-content:start}
+.step b{font-family:var(--display); font-weight:400; font-size:34px; line-height:1; color:var(--orange)}
+.step h3{font-size:17px; font-weight:700}
+.step p{font-size:14px; color:var(--on-cream-2)}
+.takes{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:14px}
+@media (max-width:860px){.takes{grid-template-columns:1fr}}
+.take{background:var(--ink-2); border:1px solid var(--line-ink); border-radius:22px; padding:24px; display:grid; gap:10px; align-content:start}
+.take b{font-family:var(--display); font-weight:400; font-size:clamp(38px,4.4vw,52px); line-height:1; color:var(--amber)}
+.take h3{font-family:var(--display); font-weight:400; font-size:28px; line-height:1.02; text-transform:uppercase}
+.take p{font-size:14.5px; color:var(--on-ink-2)}
+
+/* footer */
+.foot{background:var(--ink); padding-block:56px 36px; border-top:1px solid var(--line-ink)}
+.foot__row{display:flex; flex-wrap:wrap; justify-content:space-between; gap:20px; align-items:center}
+.foot__big{font-family:var(--display); text-transform:uppercase; font-size:clamp(34px, 5vw, 60px); line-height:1; color:var(--orange)}
+.links{display:flex; flex-wrap:wrap; gap:8px}
+.btn{display:inline-flex; align-items:center; gap:8px; padding:10px 16px; border-radius:999px; text-decoration:none; font-weight:600; font-size:14px; border:1px solid var(--line-ink); color:var(--on-ink); background:none; cursor:pointer}
+.btn:hover{border-color:var(--on-ink)}
+.btn svg{width:14px; height:14px}
+.btn--solid{background:var(--orange); border-color:var(--orange); color:var(--ink)}
+.btn--solid:hover{background:var(--amber); border-color:var(--amber)}
+.mail{margin-top:22px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; color:var(--on-ink-2); font-size:14px}
+.mail code{font-family:var(--body); font-size:15px; color:var(--on-ink); user-select:all}
+.copy{cursor:pointer; border:1px solid var(--line-ink); background:none; color:var(--on-ink-2); border-radius:999px; padding:5px 11px; font-size:12.5px; font-weight:600}
+
+/* modal (player + slides) */
+.modal{border:0; padding:0; background:transparent; max-width:none; max-height:none; width:100%; height:100%; color:var(--on-ink)}
+.modal::backdrop{background:rgba(10,9,8,.86); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px)}
+.modal__inner{position:fixed; inset:0; display:grid; place-items:center; padding:max(14px, env(safe-area-inset-top,0px)) max(14px, env(safe-area-inset-right,0px)) max(14px, env(safe-area-inset-bottom,0px)) max(14px, env(safe-area-inset-left,0px))}
+.modal__card{width:min(460px, 100%); display:grid; gap:10px}
+.modal__head{display:flex; justify-content:space-between; align-items:center; gap:12px}
+.modal__title{font-weight:600; font-size:14px; line-height:1.3; min-width:0}
+.modal__title small{display:block; color:var(--amber); font-size:11px; letter-spacing:.12em; text-transform:uppercase; font-weight:700}
+.x{cursor:pointer; flex:none; width:40px; height:40px; border-radius:50%; border:1px solid var(--line-ink); background:var(--ink-2); color:var(--on-ink); display:grid; place-items:center}
+.x svg{width:16px; height:16px}
+.stage{position:relative; border-radius:16px; overflow:hidden; background:var(--ink-2); height:min(calc(100dvh - 140px), 780px); min-height:340px}
+.stage__poster{position:absolute; inset:0; background:var(--ink-2) center/cover no-repeat}
+.stage__poster::after{content:""; position:absolute; inset:0; background:rgba(0,0,0,.35)}
+.stage iframe{position:relative; z-index:1; width:100%; height:100%; border:0; background:transparent}
+.stage--slides{display:grid; place-items:center; background:#0b0a09; touch-action:pan-y}
+.stage--slides img{max-width:100%; max-height:100%; object-fit:contain}
+.nav-arrow{position:absolute; z-index:2; top:50%; transform:translateY(-50%); width:42px; height:42px; border-radius:50%; border:0; cursor:pointer; background:rgba(255,250,243,.92); color:var(--ink); display:grid; place-items:center}
+.nav-arrow svg{width:18px; height:18px}
+.nav-arrow--l{left:10px} .nav-arrow--r{right:10px}
+.nav-arrow:disabled{opacity:.3; cursor:default}
+.modal__foot{display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; font-size:13px; color:var(--on-ink-2)}
+.dots{display:flex; gap:5px; flex-wrap:wrap}
+.dots i{width:7px; height:7px; border-radius:50%; background:var(--line-ink)}
+.dots i.on{background:var(--amber)}
+
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none !important; animation:none !important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.52.85l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 7 4.5z"/></symbol>
+  <symbol id="i-swipe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="16" rx="2"/><path d="M2 9v6M22 9v6"/></g></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-l" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-r" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></symbol>
+  <symbol id="i-li" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="4" fill="currentColor"/><path fill="#fff" d="M7 10h2.4v7H7zM8.2 6.3a1.4 1.4 0 1 1 0 2.8 1.4 1.4 0 0 1 0-2.8zM11 10h2.3v1c.4-.7 1.3-1.2 2.4-1.2 2.3 0 2.8 1.5 2.8 3.5V17h-2.4v-3.3c0-.9 0-2-1.2-2s-1.5.9-1.5 1.9V17H11z"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 14c-.6-2.6-.4-5.2.6-7.8"/><path d="M10.5 16.5c1.3-3.4 3.3-6.3 6-8.6"/><path d="M13 20.5c2.3-1.2 4.8-1.9 7.4-2"/></g></symbol>
+  <symbol id="i-zo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></g></symbol>
+</defs></svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><i><svg width="15" height="15" style="color:#141210"><use href="#i-zo"/></svg></i><span>Pragya Sharma <em>×</em> Zostel</span></a>
+    <nav class="pill-nav" aria-label="Sections">
+      <a href="#role">My role</a><a href="#instagram">Instagram</a><a href="#linkedin">LinkedIn</a><a href="#memes">Memes</a><a href="#community">Community</a><a href="#insights">Insights</a>
+    </nav>
+    <a class="cta-pill" href="https://www.instagram.com/zostel/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg>@zostel</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero__grid">
+      <div>
+        <span class="tagline"><i></i>Zostel · Social Media Manager · 2023–2026</span>
+        <h1>600K to <b>900K+</b></h1>
+        <p class="hero__script">Instagram followers, an epic journey</p>
+        <p class="hero__intro">The content playbook and strategy behind Zostel's social media.</p>
+      </div>
+      <div class="hero__phones">
+        <div data-item="ig:C_DcEeiSHQj"></div>
+        <div data-item="ig:DF7amjMyhpn"></div>
+        <div data-item="ig:DIDhvR_R0R7"></div>
+        <div class="annot" aria-hidden="true"><svg viewBox="0 0 60 36"><path d="M56 30C40 34 18 30 8 10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M3 15l5-7 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>tap any post to play</div>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>84.3M</b><span>Instagram total views, 2025</span></div>
+      <div class="stat"><b>62.5M</b><span>Carousel reach, 2024</span></div>
+      <div class="stat"><b>100+</b><span>Voiceovers for reels</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band band--cream" id="role">
+  <div class="wrap">
+    <div class="rolebox">
+      <h2 class="h2">My <span class="alt">role</span></h2>
+      <ul>
+        <li><span>01</span>Content strategy &amp; ideation</li>
+        <li><span>02</span>Instagram content calendar</li>
+        <li><span>03</span>LinkedIn calendar (2024–25)</li>
+        <li><span>04</span>Community building &amp; ORM</li>
+        <li><span>05</span>Analytics &amp; reports</li>
+        <li><span>06</span>Led interns team (2025)</li>
+      </ul>
+      <p>Worked with <b>copywriters</b>, <b>graphic designers</b> and the <b>video production team</b>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band band--ink" id="instagram">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow"><svg class="spark"><use href="#i-spark"/></svg>Instagram · @zostel · @zostelhomes</span><h2 class="h2" style="margin-top:12px">Instagram <span class="alt">playbooks</span></h2></div>
+    </div>
+
+    <article class="play" id="kpg">
+      <div class="play__head">
+        <div><p class="play__tag">Destination campaign · 7 days · Aug 2024</p><h3>#KhaoPiyoGhumo</h3><p class="play__line">Promote Rajasthan tourism: food, hidden gems, forts and folk culture. One city a day, and the Zostel properties in it.</p></div>
+        <div class="play__side">
+          <div class="nums"><div><b>20M</b><span>campaign reach</span></div><div><b>14.27M</b><span>launch carousel reach</span></div></div>
+          <ul class="myrole"><li>my role</li><li>Strategy</li><li>Calendar</li><li>On-ground shoot</li><li>Voiceovers</li><li>Carousels</li></ul>
+        </div>
+      </div>
+      <div class="railwrap"><div class="rail" data-items="ig:C_ALkzWpwZj ig:C_DcEeiSHQj ig:C_Ctc3LpKDp ig:C_NwF8sycoP ig:C_H08F1JxWC ig:C_LC1y0SdZg ig:C_KemEvp7mH ig:C_IeE8avvSw ig:C_A0XdRSBr1 ig:C_M_s7Kt9DP ig:C_PmgUJxdyL ig:C_SLURwJ581 ig:C_S2MCjyfif"></div></div>
+    </article>
+
+    <article class="play" id="epic">
+      <div class="play__head">
+        <div><p class="play__tag">IP carousel series · 2024–2026</p><h3>India's Most Epic</h3><p class="play__line">Rank the best of India: roads, train rides, lakes, food streets and more. All UGC content.</p></div>
+        <div class="play__side">
+          <div class="nums"><div><b>7.47M</b><span>views on India's Most Epic Roads</span></div><div><b>8,363</b><span>followers from that one post</span></div></div>
+          <ul class="myrole"><li>my role</li><li>Ideation</li><li>Research</li><li>Design</li><li>UGC sourcing</li></ul>
+        </div>
+      </div>
+      <div class="railwrap"><div class="rail" data-items="ig:DF7amjMyhpn ig:C8WQ3MTNSU4 ig:C-Hhy7SNpZl ig:DGuhFSPo5Hh ig:DIGDlDMyATf ig:C9mC9ZWp8Se ig:C9HuZcxJJ1O"></div></div>
+    </article>
+
+    <article class="play" id="seasonal">
+      <div class="split">
+        <div class="half">
+          <div class="play__head">
+            <div><p class="play__tag">Seasonal awareness · spring</p><h3>#SpringItOn</h3><p class="play__line">Awareness campaign for the best spots in India to witness the blooms.</p></div>
+            <div class="play__side">
+              <div class="nums"><div><b>3.3M</b><span>views across 5 spring posts</span></div><div><b>1.39M</b><span>views, Yumthang in bloom</span></div></div>
+              <ul class="myrole"><li>my role</li><li>Ideation</li><li>Calendar</li><li>UGC sourcing</li><li>Execution</li></ul>
+            </div>
+          </div>
+          <div class="railwrap"><div class="rail" data-items="ig:DGZ6nhKyrwf ig:DHGdeLGThVw ig:DGzqbPdybIs ig:DHVLWjtSkNo ig:DHx5TpGSOBg img:springiton:1 img:springiton:2 img:springiton:3 img:springiton:4 img:springiton:5 img:springiton:6"></div></div>
+        </div>
+        <div class="half">
+          <div class="play__head">
+            <div><p class="play__tag">Topical day · Valentine's · @zostelhomes</p><h3>#TwoOnTheRoad</h3><p class="play__line">Promote all couple-friendly Zostel Homes stays for Valentine's.</p></div>
+            <div class="play__side">
+              <div class="nums"><div><b>10</b><span>posts: guest couples, comics, vox-pop, teaser</span></div></div>
+              <ul class="myrole"><li>my role</li><li>Ideation</li><li>Research</li><li>Strategy</li><li>Execution</li></ul>
+            </div>
+          </div>
+          <div class="railwrap"><div class="rail" data-items="img:twor:1 img:twor:2 img:twor:3 img:twor:4 img:twor:5 img:twor:6 img:twor:7 img:twor:8 img:twor:9 ig:C3PLHjDL06N"></div></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="play" id="launches">
+      <div class="split">
+        <div class="half">
+          <div class="play__head">
+            <div><p class="play__tag">Launches · new hostels &amp; Homes</p><h3>Property launches</h3><p class="play__line">Every launch as a bundle: teaser, intro reel, area guide, creator reel.</p></div>
+            <div class="play__side">
+              <div class="nums"><div><b>788.7K</b><span>views, McLeodganj, Bhagsu, Munnar &amp; Khajjiar launches</span></div></div>
+              <ul class="myrole"><li>my role</li><li>Ideation team</li><li>Calendar</li><li>Briefs &amp; proofing</li></ul>
+            </div>
+          </div>
+          <div class="plan">
+            <button type="button" data-open="img:launchplan:1" aria-label="View: Meghalaya launch plan, Zostel Shillong"><img src="assets/img/launch-shillong.webp" alt="Meghalaya launch grid: audio trend reel, Guwahati to Shillong by helicopter, Zostel is now in Meghalaya, waterfalls guide, road-trip reel, Presenting Shillong, #NextZostel teaser, North Sikkim trip" loading="lazy" width="1399" height="874"><span>Launch plan · Zostel Shillong, Meghalaya</span></button>
+            <button type="button" data-open="img:launchplan:2" aria-label="View: Rishikesh launch plan, Zostel Tapovan"><img src="assets/img/launch-rishikesh.webp" alt="Rishikesh launch grid: chill weekend in Rishikesh reel, property carousels, Zostel is now in Tapovan, Maldives comparison carousel, #NextZostel teaser reel" loading="lazy" width="1398" height="877"><span>Launch plan · Zostel Tapovan, Rishikesh</span></button>
+          </div>
+          <div class="railwrap"><div class="rail" data-items="ig:DDrblawTB4k ig:DDuMwuuzosN ig:Crnm8hxLNfz"></div></div>
+        </div>
+        <div class="half">
+          <div class="play__head">
+            <div><p class="play__tag">Launches · merchandise</p><h3>Merch launch</h3><p class="play__line">Travel bags and T-shirts launched by riding trends, built for reach.</p></div>
+            <div class="play__side">
+              <div class="nums"><div><b>4.23M</b><span>views on the travel-bags reel</span></div></div>
+              <ul class="myrole"><li>my role</li><li>Ideation team</li><li>Calendar</li><li>VO where needed</li></ul>
+            </div>
+          </div>
+          <div class="railwrap"><div class="rail" data-items="ig:DHDuIQzx9an ig:CxU3GS0RWi1 ig:Cy6CvtbxoyK"></div></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="play" id="ai">
+      <div class="play__head">
+        <div><p class="play__tag">Experiments · 2024–2026</p><h3>AI-generated content</h3><p class="play__line">MidJourney, ChatGPT and Gemini for what a camera can't shoot: imagined worlds and dense travel maps.</p></div>
+        <div class="play__side">
+          <ul class="myrole"><li>my role</li><li>Ideation</li><li>AI creative generation</li><li>Calendar</li></ul>
+        </div>
+      </div>
+      <div class="railwrap"><div class="rail" data-items="ig:DXCBENuCcxk ig:DGPnftHyaey ig:DYMIsSAiTOY ig:DFHl9cFyfHo ig:C9ojz8WpOA0 ig:C-nHJdLtIr0"></div></div>
+    </article>
+
+    <article class="play" id="homes">
+      <div class="play__head">
+        <div><p class="play__tag">@zostelhomes · content pillars</p><h3>Zostel Homes</h3><p class="play__line">Slower and warmer than @zostel: regional food, festivals and art, plus guests' stays in their own words.</p></div>
+        <div class="play__side">
+          <ul class="myrole"><li>my role</li><li>Pillar design</li><li>Research</li><li>Carousels</li><li>UGC curation</li></ul>
+        </div>
+      </div>
+      <div class="railwrap"><div class="rail" data-items="ig:C1_Xq1jSW62 ig:C8L7gDPNDYC ig:C9UAlkISZdK ig:C_Ay6XKtBjQ ig:C_2NrmoyC9m ig:C8qz_BDStwD ig:C_UseuXSr-z"></div></div>
+    </article>
+  </div>
+</section>
+
+<section class="band band--li" id="linkedin">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow"><svg class="spark"><use href="#i-spark"/></svg>LinkedIn · Zostel</span><h2 class="h2" style="margin-top:12px">LinkedIn <span class="alt">playbooks</span></h2></div>
+    </div>
+
+    <article class="play">
+      <div class="play__head">
+        <div><p class="play__tag">Storytelling · owners, team, creators, travellers</p><h3>People stories</h3><p class="play__line">Real names, real journeys.</p></div>
+        <div class="play__side">
+          <div class="nums"><div><b>155</b><span>reactions on Snehal's Spiti story</span></div><div><b>2.4×</b><span>carousel engagement rate</span></div></div>
+          <ul class="myrole"><li>my role</li><li>Ideation</li><li>Research</li><li>Sourcing</li><li>Calendar</li></ul>
+        </div>
+      </div>
+      <div class="railwrap"><div class="rail" data-items="car:hampi car:bala car:mcleodganj car:cm-poombarai car:akash car:marvin li:7251493463362347009 car:runali car:vachan car:travstory"></div></div>
+    </article>
+
+    <article class="play">
+      <div class="play__head">
+        <div><p class="play__tag">Recurring series · lesser-known destinations</p><h3>#IndiaUnlocked</h3><p class="play__line">One offbeat village or valley per chapter.</p></div>
+        <div class="play__side">
+          <ul class="myrole"><li>my role</li><li>Series design</li><li>Research</li><li>Calendar</li><li>Copy briefs</li></ul>
+        </div>
+      </div>
+      <div class="railwrap"><div class="rail" data-items="li:7248588772571824129 car:iu-7 car:iu-8 car:iu-thirunelly"></div></div>
+    </article>
+
+    <article class="play">
+      <div class="play__head">
+        <div><p class="play__tag">Recurring series · monthly &amp; seasonal</p><h3>Top destinations &amp; Zostels of the month</h3><p class="play__line">The season's best places to go, and the month's best-rated Zostels.</p></div>
+        <div class="play__side">
+          <ul class="myrole"><li>my role</li><li>Series design</li><li>Calendar</li><li>Copy briefs</li></ul>
+        </div>
+      </div>
+      <div class="railwrap"><div class="rail" data-items="car:topz car:oct car:nov li:7249317471680151552 car:winter car:top2025"></div></div>
+    </article>
+
+    <article class="play">
+      <div class="play__head">
+        <div><p class="play__tag">Year-end &amp; utility</p><h3>Valentine's week, Wrapped &amp; explainers</h3><p class="play__line">Topical and useful posts: find-a-Zostel matches, a holiday calendar, a year in review, myths busted.</p></div>
+        <div class="play__side">
+          <ul class="myrole"><li>my role</li><li>Campaign strategy</li><li>Calendar</li></ul>
+        </div>
+      </div>
+      <div class="railwrap"><div class="rail" data-items="car:matchz car:findmatch car:lovelang car:cal2025 car:wrapped car:corp car:travelnew car:myths car:types"></div></div>
+    </article>
+
+    <article class="play">
+      <div class="play__head">
+        <div><p class="play__tag">Employer &amp; partner brand</p><h3>Life at Zostel &amp; growth</h3><p class="play__line">Zostelers on camera, team stories, and the B2B side: how to build or own a Zostel, volunteering and hiring.</p></div>
+        <div class="play__side">
+          <div class="nums"><div><b>86</b><span>reactions, my Problem vs Solution episode</span></div></div>
+          <ul class="myrole"><li>my role</li><li>Ideation</li><li>Calendar</li><li>On camera</li></ul>
+        </div>
+      </div>
+      <div class="railwrap"><div class="rail" data-items="li:7274678671129419777 li:7266035254916722688 car:laz-lonavala car:build car:own car:volunteer car:hiring car:carnival img:diwali"></div></div>
+    </article>
+  </div>
+</section>
+
+<section class="band band--orange" id="memes">
+  <div class="wrap">
+    <article class="play">
+      <div class="play__head">
+        <div><p class="play__tag" style="color:var(--ink)">Instagram · always-on · moment marketing</p><h3>Memes &amp; trend hopping</h3><p class="play__line" style="color:rgba(20,18,16,.8)">Fast, relatable posts mixing travel and the news. Built for reach to people who don't know Zostel yet.</p></div>
+        <div class="play__side">
+          <div class="nums"><div><b style="color:var(--paper)">701K</b><span style="color:rgba(20,18,16,.8)">views on the top trend reel</span></div><div><b style="color:var(--paper)">2.35M</b><span style="color:rgba(20,18,16,.8)">views across 9 trend posts</span></div></div>
+          <ul class="myrole"><li style="color:var(--ink)">my role</li><li>Ideation</li><li>Calendar</li><li>Canva &amp; AI creatives</li></ul>
+        </div>
+      </div>
+      <div class="railwrap"><div class="rail" data-items="ig:DGqBJyZpTkT ig:DHnO33xy1pV ig:DHYbQrbyW6t ig:DGxAYNPREzZ img:memes:2 ig:DGsmrZKNTL- ig:DHKvvGXRHK_ ig:DHV1zY0TH-M img:memes:5 ig:DHdk2kXydRE img:memes:7 ig:DHYq_hFTXn2 img:memes:3 img:memes:6"></div></div>
+    </article>
+  </div>
+</section>
+
+<section class="band band--cream" id="community">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow"><svg class="spark"><use href="#i-spark"/></svg>Community building</span><h2 class="h2" style="margin-top:12px">An audience that <span class="alt">talks back</span></h2></div>
+      <p class="lede">What travellers said became content, and the content asked them to say more.</p>
+    </div>
+    <article class="play">
+      <div class="play__head">
+        <div><p class="play__tag">Instagram · UGC, Life at Zostel, broadcast channel</p><h3>Community in the feed</h3></div>
+        <div class="play__side">
+          <div class="nums"><div><b>24.5K</b><span>Zostel Common Room broadcast channel members</span></div></div>
+          <ul class="myrole"><li>my role</li><li>Community &amp; ORM</li><li>UGC curation</li><li>Calendar</li></ul>
+        </div>
+      </div>
+      <div class="railwrap"><div class="rail" data-items="img:community ig:DGCv8swyX84 ig:DHNxSISyjhW ig:DG0oOzISEGG car:laz2025 ig:DF9oUa8SZ9k"></div></div>
+    </article>
+  </div>
+</section>
+
+<section class="band band--ink" id="insights">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow"><svg class="spark"><use href="#i-spark"/></svg>Insights &amp; conclusion</span><h2 class="h2" style="margin-top:12px">What the data <span class="alt">taught me</span></h2></div>
+      <p class="lede">From the monthly post-level reports I built.</p>
+    </div>
+    <div class="takes">
+      <div class="take"><b>0.20–0.26%</b><h3>Maps convert</h3><p>Udaipur, West Sikkim and Kumaon maps turned viewers into followers at about 20× a typical meme's rate. A map promises a whole trip.</p></div>
+      <div class="take"><b>8,363</b><h3>Series earn follows</h3><p>Epic Roads and #ZostelTop50 (up to 0.56%) gave people a reason to come back for the next one.</p></div>
+      <div class="take"><b>62.5M</b><h3>Carousels compound</h3><p>Carousels out-reached reels in 2024 (62.5M vs 49.2M) because every swipe and save is a signal.</p></div>
+    </div>
+    <div class="concl"><small>Conclusion</small><p>Plan around real demand, build series people come back for, and let travellers tell the story.</p></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__row">
+      <p class="foot__big">Safe travels.</p>
+      <div class="links">
+        <a class="btn" href="https://www.instagram.com/zostel/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg>@zostel</a>
+        <a class="btn" href="https://www.instagram.com/zostelhomes/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg>@zostelhomes</a>
+        <a class="btn" href="https://www.linkedin.com/company/zostel/" target="_blank" rel="noopener"><svg><use href="#i-li"/></svg>Zostel</a>
+        <a class="btn btn--solid" href="https://www.linkedin.com/in/pragya-sharma18/" target="_blank" rel="noopener"><svg><use href="#i-li"/></svg>Pragya Sharma</a>
+      </div>
+    </div>
+    <div class="mail">Pragya Sharma · Social Media Manager · <code id="mailText">pragya.sharmaworks@gmail.com</code><button class="copy" id="copyMail" type="button">Copy</button></div>
+  </div>
+</footer>
+
+<dialog class="modal" id="modal" aria-label="Post viewer">
+  <div class="modal__inner" id="modalInner">
+    <div class="modal__card">
+      <div class="modal__head"><div class="modal__title" id="mTitle"></div><button class="x" id="mClose" type="button" aria-label="Close"><svg><use href="#i-x"/></svg></button></div>
+      <div class="stage" id="mStage"></div>
+      <div class="modal__foot" id="mFoot"></div>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  "use strict";
+  // [platform, reel?, title, number, unit, format]
+  var P = {
+    "C_ALkzWpwZj":["ig",0,"Can't decide where to go in Rajasthan?","14.27M","reach","Launch carousel"],
+    "C_DcEeiSHQj":["ig",1,"The BEST food reccos in Jodhpur","40.2K","likes","On-camera reel"],
+    "C_Ctc3LpKDp":["ig",0,"Jodhpur's most picture-perfect spots","13.9K","likes","Guide carousel"],
+    "C_NwF8sycoP":["ig",1,"Jaipur hai har angle se waah","21.6K","likes","Aerial reel"],
+    "C_H08F1JxWC":["ig",0,"A cosmic party in Jaisalmer's sands","10.9K","likes","Carousel"],
+    "C_LC1y0SdZg":["ig",1,"Kuldhara: you can't stay after 6PM","2K","likes","Voiceover reel"],
+    "C_KemEvp7mH":["ig",0,"Bundi, Rajasthan's treasure trove","10.3K","likes","Carousel"],
+    "C_IeE8avvSw":["ig",0,"Know these spots around Udaipur?","7.5K","likes","Quiz carousel"],
+    "C_A0XdRSBr1":["ig",1,"What's your favourite place in Rajasthan?","1.1K","likes","Vox-pop reel"],
+    "C_M_s7Kt9DP":["ig",0,"Pushkar's many moods","8.8K","likes","Carousel"],
+    "C_PmgUJxdyL":["ig",1,"Where monsoon meets Bundi","2K","likes","Reel"],
+    "C_SLURwJ581":["ig",0,"Offbeat Rajasthan: a DIY itinerary","3.6K","likes","Itinerary"],
+    "C_S2MCjyfif":["ig",1,"Meet ghevar, Rajasthan's dessert","1.6K","likes","Food reel"],
+    "DF7amjMyhpn":["ig",0,"India's most epic roads","7.47M","views","IP carousel"],
+    "C8WQ3MTNSU4":["ig",0,"The most scenic train rides","81.2K","likes","IP carousel"],
+    "C9O1bW4p2pW":["ig",0,"Share with your jigri bros","71.7K","likes","IP carousel"],
+    "C-Hhy7SNpZl":["ig",0,"The most scenic lakes in India","20.3K","likes","IP carousel"],
+    "DGuhFSPo5Hh":["ig",0,"India's most epic food streets","226K","views","IP carousel"],
+    "DIGDlDMyATf":["ig",0,"India's most epic gardens","120K","views","IP carousel"],
+    "C9mC9ZWp8Se":["ig",0,"India's top cloud-chasing spots","8.4K","likes","IP carousel"],
+    "C9HuZcxJJ1O":["ig",0,"Where the real heart of India lies","7.2K","likes","IP carousel"],
+    "C-cHYQFSq2b":["ig",0,"If you like travelling, swipe","7.2K","likes","IP carousel"],
+    "DHaZrx6yqZE":["ig",0,"An international trip vs Pokhara","2.04M","views","Comparison"],
+    "DHk7xZRy6kx":["ig",0,"Cheog, Himachal","623K","views","Awareness carousel"],
+    "DHu4RFPxM-i":["ig",1,"Lonavala's Maganlal chikki","913K","views","Food reel"],
+    "DG2nd2NyPiW":["ig",0,"Forts of Rajasthan","649K","views","Guide carousel"],
+    "DGKhkIaySwE":["ig",0,"Gokarna is more than beaches","553K","views","Guide carousel"],
+    "DGfab3iyflV":["ig",0,"Why Vagamon","347K","views","Awareness carousel"],
+    "DHFwwvIyZqs":["ig",0,"Kumaon: Nainital, Mukteshwar & beyond","315K","views","Map"],
+    "DH28s19yyX4":["ig",0,"Hidden places around Kodaikanal","273K","views","Guide carousel"],
+    "DGhpV1TyEdC":["ig",0,"Udaipur and around","270K","views","Map"],
+    "DITASdlynzy":["ig",0,"West Sikkim and around","270K","views","Map"],
+    "DFuM8I-S_vl":["ig",0,"Offbeat Goa","246K","views","Guide carousel"],
+    "DIN4ispyW-D":["ig",0,"Kareri Lake trek + Zostel","234K","views","One-day campaign"],
+    "DH8sn5_MjxV":["ig",1,"Rinchenpong, Sikkim","128K","views","One-day campaign"],
+    "DIDhvR_R0R7":["ig",1,"#ZostelTop50: NH44","294K","views","Voiceover reel"],
+    "DGBGOqVxGpM":["ig",1,"#ZostelTop50: Suraal Bhatori","273K","views","Voiceover reel"],
+    "DCWjUj_ssgX":["ig",1,"#ZostelTop50: India's only active volcano","63K","likes","Voiceover reel"],
+    "DHbFWjmT0-3":["ig",1,"Pokhara in 30 seconds","144K","views","Voiceover reel"],
+    "C_23yHQSQZU":["ig",1,"Bhutan's Tiger's Nest hike","1.8K","likes","Voiceover reel"],
+    "DAc2TNfSOm-":["ig",1,"Two October road trips","1K","likes","On-camera reel"],
+    "DGZ6nhKyrwf":["ig",0,"Spring in the mountains","857K","views","#SpringItOn"],
+    "DHGdeLGThVw":["ig",1,"Yumthang, Sikkim in bloom","1.39M","views","Seasonal reel"],
+    "DGzqbPdybIs":["ig",0,"Bangalore in spring","548K","views","#SpringItOn"],
+    "DHVLWjtSkNo":["ig",0,"Spring in Delhi","421K","views","#SpringItOn"],
+    "DHx5TpGSOBg":["ig",0,"Srinagar's tulip garden","99K","views","#SpringItOn"],
+    "DGxse7QScgk":["ig",0,"India's best places to celebrate Holi","221K","views","Topical carousel"],
+    "DF4jQXnSMTq":["ig",0,"Holi in Pushkar","191K","views","Topical carousel"],
+    "DGQkGnct8Jn":["ig",1,"Holi in Jaisalmer","83K","views","Topical reel"],
+    "DGVuv0BSKTM":["ig",1,"Holi in Sangla","70K","views","Topical reel"],
+    "C3PLHjDL06N":["ig",0,"#TwoOnTheRoad: Varun & Mittali","650","likes","UGC couple story"],
+    "C58Vs7JMtDR":["ig",1,"The roads to Himachal's Zostels are open","11.8K","likes","Seasonal news"],
+    "DGqBJyZpTkT":["ig",1,"Trend reel: college edition","701K","views","Trend reel"],
+    "DHnO33xy1pV":["ig",0,"Society without ___","383K","views","Meme"],
+    "DHYbQrbyW6t":["ig",0,"Welcome back, Sunita & Butch","270K","views","Moment marketing"],
+    "DGxAYNPREzZ":["ig",1,"Booking a Tatkal ticket","239K","views","Trend reel"],
+    "DGsmrZKNTL-":["ig",1,"Relatable travel trend","222K","views","Trend reel"],
+    "DHKvvGXRHK_":["ig",1,"Types of people on Holi","156K","views","Trend reel"],
+    "DHV1zY0TH-M":["ig",1,"Greatest Noida","153K","views","Trend reel"],
+    "DGnwQg0toNa":["ig",1,"Relatable trend reel","145K","views","Trend reel"],
+    "DHdk2kXydRE":["ig",0,"Highly recommend","137K","views","Meme"],
+    "DHYq_hFTXn2":["ig",1,"Me & my bank account","93K","views","Trend reel"],
+    "DHDuIQzx9an":["ig",1,"Not just a bag: Zostel travel bags","4.23M","views","Merch reel"],
+    "Crnm8hxLNfz":["ig",1,"#NextZostel: The ___ Album","3K","likes","Launch teaser"],
+    "CxU3GS0RWi1":["ig",1,"#NextZostel: guess the location","940","likes","Launch teaser"],
+    "Cy6CvtbxoyK":["ig",1,"#ZostelMerch: 10 years","1K","likes","Merch teaser"],
+    "DIQbFZSSkdl":["ig",0,"Zostel Homes Shimla","124K","views","Intro carousel"],
+    "DIBP6lOysDY":["ig",0,"Around Zostel McLeodganj","130K","views","Area guide"],
+    "DIbYuPyTr22":["ig",1,"Kasol & its offbeat neighbours","118K","views","Area guide reel"],
+    "DGPnftHyaey":["ig",0,"MidJourney reviews the Eiffel Tower","119K","views","AI carousel"],
+    "C9ojz8WpOA0":["ig",0,"A Zostel on the Moon","2.6K","likes","AI carousel"],
+    "C-nHJdLtIr0":["ig",1,"Our 11th birthday travel multiverse","714","likes","AI reel"],
+    "C1_Xq1jSW62":["ig",0,"En Ooru, Kerala's first tribal village","416","likes","Culture carousel"],
+    "C8L7gDPNDYC":["ig",0,"Homes in the hills: art-chitecture","223","likes","Culture carousel"],
+    "C9UAlkISZdK":["ig",0,"Patra: one dish, many names","162","likes","Culture carousel"],
+    "C_Ay6XKtBjQ":["ig",0,"Pushkar's walls as an art gallery","160","likes","Culture carousel"],
+    "C_2NrmoyC9m":["ig",0,"Onam in Wayanad","92","likes","Culture carousel"],
+    "C8qz_BDStwD":["ig",0,"Samiksha's family monsoon at Bhor","508","likes","Guest story"],
+    "C_UseuXSr-z":["ig",0,"Rupanjita & Ritu's workation in Laida","182","likes","Guest story"],
+    "DGCv8swyX84":["ig",0,"Met at Zostel: Navya & Siddharth","142K","views","Love story"],
+    "DHNxSISyjhW":["ig",0,"Life at Zostel: Holi","146K","views","Life at Zostel"],
+    "DG0oOzISEGG":["ig",0,"Life at Zostel in February","117K","views","Life at Zostel"],
+    "DHpzTG9yRKc":["ig",0,"Life at Zostel Lonavala","118K","views","Life at Zostel"],
+    "DF9oUa8SZ9k":["ig",0,"Zostel Delhi's travellers from abroad","87K","views","Life at Zostel"],
+    "7251493463362347009":["li",0,"It took Snehal 10 years to reach Spiti","155","reactions","Traveller story"],
+    "7248588772571824129":["li",0,"#IndiaUnlocked: Rashil, Lahaul","41","reactions","Series"],
+    "7249317471680151552":["li",0,"Autumn hues in India","56","reactions","Seasonal"],
+    "7274678671129419777":["li",1,"Problem vs Solution: me on trends","86","reactions","Employee video"],
+    "7266035254916722688":["li",1,"Problem vs Solution: creative block","47","reactions","Employee video"]
+  };
+  // carousels from the work folder: [slides, title, format]
+  var C = {
+    "hampi":[5,"Built with love: Zostel Hampi","Meet the owners"],
+    "owner-poombarai":[10,"The Zostel Poombarai story","Meet the owners"],
+    "bala":[5,"Meet Bala, owner of Zostel Poombarai","Meet the owners"],
+    "mcleodganj":[8,"Zostel Dharamkot & McLeodganj, before and after","Story of Zostels"],
+    "cm-poombarai":[9,"Our community manager at Poombarai","Community manager"],
+    "akash":[5,"Creator story: Akash Mohan","Creator story"],
+    "marvin":[5,"Meet Marvin, our ZoTrips guide","Team story"],
+    "niharika":[6,"Niharika: from 'sold out' to Chandrashila","Traveller story"],
+    "runali":[5,"Runali: 4 girls, 1 backpacking trip","Traveller story"],
+    "vachan":[7,"Vachan: 11 Zostels, 11 chapters","Traveller story"],
+    "travstory":[5,"Workations made fun: Khushbu","Traveller story"],
+    "jaisalmer":[7,"A traveller's Jaisalmer","Traveller story"],
+    "zotrips-story":[7,"A ZoTrips traveller's story","Traveller story"],
+    "zotrips-story2":[6,"A ZoTrips traveller's story, part 2","Traveller story"],
+    "iu-7":[7,"#IndiaUnlocked: Kalpa","Series"],
+    "iu-8":[7,"#IndiaUnlocked: Banikhet","Series"],
+    "iu-thirunelly":[7,"#IndiaUnlocked: Thirunelly","Series"],
+    "topz":[6,"Best Zostels of September","Top Zostels"],
+    "oct":[6,"Top 5 Zostels of October","Top Zostels"],
+    "nov":[6,"Top 5 Zostels of November","Top Zostels"],
+    "winter":[6,"Embrace winter's charm","Destination of the season"],
+    "top2025":[8,"2025's top destinations","Destination of the season"],
+    "matchz":[7,"Find a Zostel: Himachal edition","Valentine's week"],
+    "findmatch":[7,"Find a Zostel: Kerala edition","Valentine's week"],
+    "lovelang":[7,"When your love language is travel","Valentine's week"],
+    "cal2025":[8,"Travel for 42 days in 2025","Year-end utility"],
+    "wrapped":[8,"Zostel Wrapped 2024","Year-end"],
+    "corp":[7,"Corporate employees in 2025","Year-end"],
+    "travelnew":[6,"New year, new ways to travel","Year-end"],
+    "myths":[5,"Travel myths debunked","Explainer"],
+    "types":[6,"5 types of travellers","Explainer"],
+    "laz-lonavala":[5,"Life at Zostel: Lonavala","Life at Zostel"],
+    "laz2025":[8,"Life at Zostel 2025","Life at Zostel"],
+    "build":[7,"Build the next big Zostel","Partner brand"],
+    "own":[5,"Who can own a Zostel?","Partner brand"],
+    "volunteer":[4,"Volunteering programme","Programme"],
+    "hiring":[2,"Join the Zo Trips team","Hiring"],
+    "carnival":[8,"Mussoorie Winterline Carnival 2024","Event"]
+  };
+  // single images / image groups
+  var G = {
+    "springiton":{n:6, dir:"assets/car/springiton/", title:"#SpringItOn story", fmt:"Story with #SpringItOn sticker", tall:1},
+    "memes":{n:7, dir:"assets/car/memes/", title:"Meme", fmt:"Meme design"},
+    "homes1":{src:"assets/img/notion-homes1.jpg", title:"#TwoOnTheRoad on @zostelhomes", fmt:"Valentine's grid"},
+    "ai":{src:"assets/img/c-ai.jpg", title:"AI travel maps & imagined worlds", fmt:"AI creatives"},
+    "community":{src:"assets/img/c-community.jpg", title:"Common Room, story stickers & 'picked by you'", fmt:"Community"},
+    "diwali":{src:"assets/car/singles/diwali-hq.jpg", title:"Diwali at Zostel HQ", fmt:"Team post"}
+  };
+
+  // Instagram cards show views only: report figures, or Instagram's public view count for reels.
+  var V = {
+    "C_DcEeiSHQj":"479K","C_NwF8sycoP":"251K","C_LC1y0SdZg":"24.1K","C_PmgUJxdyL":"18.2K","C_S2MCjyfif":"18.1K","C_A0XdRSBr1":"16.6K",
+    "DF7amjMyhpn":"7.47M","DGuhFSPo5Hh":"226K","DIGDlDMyATf":"120K","DIDhvR_R0R7":"294K",
+    "DGZ6nhKyrwf":"857K","DHGdeLGThVw":"1.39M","DGzqbPdybIs":"548K","DHVLWjtSkNo":"421K","DHx5TpGSOBg":"99K",
+    "DHDuIQzx9an":"4.23M","Crnm8hxLNfz":"44.4K","CxU3GS0RWi1":"19.8K","Cy6CvtbxoyK":"22.5K","DIQbFZSSkdl":"124K","DIBP6lOysDY":"130K","DIbYuPyTr22":"118K",
+    "DGPnftHyaey":"119K","C-nHJdLtIr0":"8.6K",
+    "DGqBJyZpTkT":"701K","DHnO33xy1pV":"383K","DHYbQrbyW6t":"270K","DGxAYNPREzZ":"239K","DGsmrZKNTL-":"222K","DHKvvGXRHK_":"156K","DHV1zY0TH-M":"153K","DGnwQg0toNa":"145K","DHdk2kXydRE":"137K","DHYq_hFTXn2":"93K",
+    "DGCv8swyX84":"142K","DHNxSISyjhW":"146K","DG0oOzISEGG":"117K","DHpzTG9yRKc":"118K","DF9oUa8SZ9k":"87K"
+  };
+  for (var vid in P) { if (P[vid][0] === "ig") { P[vid][3] = V[vid] || ""; P[vid][4] = "views"; } }
+  P["C9HuZcxJJ1O"][2] = "India's most epic villages";
+  P["CxU3GS0RWi1"][2] = "#WearItNow: T-shirt launch teaser"; P["CxU3GS0RWi1"][5] = "Merch teaser";
+  P["DXCBENuCcxk"] = ["ig",0,"Must-visit hill stations in South India","542K","views","AI map carousel"];
+  P["DYMIsSAiTOY"] = ["ig",0,"India's most surreal stargazing spots","","views","AI map carousel"];
+  P["DFHl9cFyfHo"] = ["ig",0,"If it snowed in Bengaluru","","views","AI meme"];
+  P["DDrblawTB4k"] = ["ig",1,"Dancing around the new Zostel Rishikesh (Tapovan)","25.7K","views","Launch intro reel"];
+  P["DDuMwuuzosN"] = ["ig",1,"Neergarh Waterfall, 4 km from Zostel Tapovan","19.7K","views","Area guide reel"];
+  G.twor = {n:9, dir:"assets/car/twor/", title:"#TwoOnTheRoad on @zostelhomes", fmt:"#TwoOnTheRoad",
+    titles:["Romantic escapes you can take round the year","7 places for your perfect Valentine's date","What's your idea of a perfect travel date?","It's not a couple's trip if…","#TwoOnTheRoad: stay tuned","It's snowing in Himachal!","Can I tell you a secret?","Solo vs with a partner","A guest couple's Zostel Homes stay"]};
+
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); }
+  function pad(n){ return (n < 10 ? "0" : "") + n; }
+  function use(id){ return '<svg><use href="#' + id + '"/></svg>'; }
+  function thumbP(id){ return "assets/thumbs/" + P[id][0] + "-" + id + ".jpg"; }
+  function origP(id){ var d = P[id]; return d[0] === "ig" ? "https://www.instagram.com/" + (d[1] ? "reel" : "p") + "/" + id + "/" : "https://www.linkedin.com/feed/update/urn:li:activity:" + id + "/"; }
+  function embedP(id){ var d = P[id]; return d[0] === "ig" ? "https://www.instagram.com/" + (d[1] ? "reel" : "p") + "/" + id + "/embed/" : "https://www.linkedin.com/embed/feed/update/urn:li:activity:" + id; }
+  function slidesC(k){ var a = []; for (var i = 1; i <= C[k][0]; i++) a.push("assets/car/" + k + "/" + pad(i) + ".jpg"); return a; }
+  G.launchplan = {srcs:["assets/img/launch-shillong.webp","assets/img/launch-rishikesh.webp"], title:"Property launch plans", fmt:"Launch plan"};
+  function slidesG(k){ var g = G[k]; if (g.srcs) return g.srcs; if (g.src) return [g.src]; var a = []; for (var i = 1; i <= g.n; i++) a.push(g.dir + pad(i) + ".jpg"); return a; }
+
+  function card(tok){
+    var parts = tok.split(":"), type = parts[0], key = parts[1], html = "";
+    if (type === "ig" || type === "li") {
+      var d = P[key]; if (!d) return "";
+      html = '<button class="card' + (d[1] ? " card--r" : "") + '" type="button" data-open="' + type + ":" + key + '" aria-label="Play: ' + esc(d[2]) + '">' +
+        '<span class="card__frame"><img src="' + thumbP(key) + '" alt="" loading="lazy">' +
+        '<span class="card__badge">' + use(d[0] === "ig" ? "i-ig" : "i-li") + (d[0] === "ig" ? "Instagram" : "LinkedIn") + '</span>' +
+        '<span class="card__play">' + use("i-play") + '</span><span class="card__cap">' + esc(d[2]) + '</span></span>' +
+        '<span class="card__meta"><span class="card__fmt">' + esc(d[5]) + '</span>' + (d[3] ? '<span class="card__num">' + esc(d[3]) + '<small>' + esc(d[4]) + '</small></span>' : '') + '</span></button>';
+    } else if (type === "car") {
+      var c = C[key]; if (!c) return "";
+      html = '<button class="card card--car" type="button" data-open="car:' + key + '" aria-label="Swipe: ' + esc(c[1]) + '">' +
+        '<span class="card__frame"><img src="assets/car/' + key + '/01.jpg" alt="" loading="lazy">' +
+        '<span class="card__badge">' + use("i-swipe") + c[0] + ' slides</span>' +
+        '<span class="card__play">' + use("i-swipe") + '</span><span class="card__cap">' + esc(c[1]) + '</span></span>' +
+        '<span class="card__meta"><span class="card__fmt">LinkedIn carousel</span><span class="card__num" style="font-size:17px">' + esc(c[2]) + '</span></span></button>';
+    } else if (type === "img") {
+      var g = G[key]; if (!g) return "";
+      var idx = parts[2] ? parseInt(parts[2], 10) : 1, src = g.src || (g.dir + pad(idx) + ".jpg"), gt = g.titles ? g.titles[idx - 1] : g.title;
+      html = '<button class="card card--img' + (g.tall ? " card--r" : "") + '" type="button" data-open="img:' + key + ':' + idx + '" aria-label="View: ' + esc(gt) + '">' +
+        '<span class="card__frame"><img src="' + src + '" alt="" loading="lazy">' +
+        '<span class="card__play">' + use("i-swipe") + '</span><span class="card__cap">' + esc(gt) + '</span></span>' +
+        '<span class="card__meta"><span class="card__fmt">Tap to view</span><span class="card__num" style="font-size:17px">' + esc(g.fmt) + '</span></span></button>';
+    }
+    return html;
+  }
+  function toNode(html){ var t = document.createElement("div"); t.innerHTML = html; return t.firstChild; }
+
+  document.querySelectorAll("[data-item]").forEach(function(el){ var n = toNode(card(el.getAttribute("data-item"))); if (n) el.replaceWith(n); });
+  document.querySelectorAll(".rail[data-items]").forEach(function(rail){
+    var toks = rail.getAttribute("data-items").split(/\s+/);
+    rail.innerHTML = toks.map(card).join("");
+    var wrap = rail.parentNode;
+    var l = toNode('<button class="railbtn railbtn--l" type="button" aria-label="Scroll left">' + use("i-l") + '</button>');
+    var r = toNode('<button class="railbtn railbtn--r" type="button" aria-label="Scroll right">' + use("i-r") + '</button>');
+    l.addEventListener("click", function(){ rail.scrollBy({left: -rail.clientWidth * .8, behavior: "smooth"}); });
+    r.addEventListener("click", function(){ rail.scrollBy({left: rail.clientWidth * .8, behavior: "smooth"}); });
+    wrap.appendChild(l); wrap.appendChild(r);
+    var cnt = document.createElement("p"); cnt.className = "count"; cnt.textContent = toks.length + " pieces · scroll for more";
+    wrap.appendChild(cnt);
+  });
+
+  // modal
+  var dlg = document.getElementById("modal"), stage = document.getElementById("mStage"), ttl = document.getElementById("mTitle"), foot = document.getElementById("mFoot"), last = null, slides = [], at = 0;
+  function show(){ if (typeof dlg.showModal === "function") { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute("open", ""); }
+  function close(){ stage.innerHTML = ""; slides = []; if (dlg.open) { if (dlg.close) dlg.close(); else dlg.removeAttribute("open"); } if (last && last.focus) last.focus(); }
+  function openPost(id){
+    var d = P[id];
+    ttl.innerHTML = "<small>" + (d[0] === "ig" ? "Instagram · " : "LinkedIn · ") + esc(d[5]) + "</small>" + esc(d[2]);
+    stage.className = "stage";
+    stage.innerHTML = '<div class="stage__poster" style="background-image:url(\'' + thumbP(id) + '\')"></div><iframe src="' + embedP(id) + '" title="' + esc(d[2]) + '" allow="autoplay; encrypted-media; fullscreen; clipboard-write" allowfullscreen></iframe>';
+    foot.innerHTML = '<span>' + (d[3] ? esc(d[3] + " " + d[4]) : "") + '</span><a class="btn btn--solid" href="' + origP(id) + '" target="_blank" rel="noopener">Open on ' + (d[0] === "ig" ? "Instagram" : "LinkedIn") + ' ' + use("i-arrow") + '</a>';
+    show();
+  }
+  function renderSlide(){
+    var img = stage.querySelector("img"); img.src = slides[at];
+    stage.querySelector(".nav-arrow--l").disabled = at === 0;
+    stage.querySelector(".nav-arrow--r").disabled = at === slides.length - 1;
+    var dots = foot.querySelector(".dots"); if (dots) dots.innerHTML = slides.map(function(_, i){ return '<i' + (i === at ? ' class="on"' : '') + '></i>'; }).join("");
+    var c = foot.querySelector(".ctr"); if (c) c.textContent = (at + 1) + " / " + slides.length;
+  }
+  function openSlides(list, start, title, kicker){
+    slides = list; at = Math.max(0, Math.min(start, list.length - 1));
+    ttl.innerHTML = "<small>" + esc(kicker) + "</small>" + esc(title);
+    stage.className = "stage stage--slides";
+    stage.innerHTML = '<img alt="' + esc(title) + '"><button class="nav-arrow nav-arrow--l" type="button" aria-label="Previous slide">' + use("i-l") + '</button><button class="nav-arrow nav-arrow--r" type="button" aria-label="Next slide">' + use("i-r") + '</button>';
+    foot.innerHTML = '<div class="dots"></div><span class="ctr"></span>';
+    stage.querySelector(".nav-arrow--l").addEventListener("click", function(){ if (at > 0) { at--; renderSlide(); } });
+    stage.querySelector(".nav-arrow--r").addEventListener("click", function(){ if (at < slides.length - 1) { at++; renderSlide(); } });
+    renderSlide(); show();
+  }
+  var tx = null;
+  stage.addEventListener("touchstart", function(e){ if (slides.length) tx = e.touches[0].clientX; }, {passive: true});
+  stage.addEventListener("touchend", function(e){ if (tx === null || !slides.length) return; var dx = e.changedTouches[0].clientX - tx; tx = null;
+    if (dx < -40 && at < slides.length - 1) { at++; renderSlide(); } else if (dx > 40 && at > 0) { at--; renderSlide(); } }, {passive: true});
+  document.addEventListener("keydown", function(e){ if (!dlg.open || !slides.length) return;
+    if (e.key === "ArrowRight" && at < slides.length - 1) { at++; renderSlide(); } if (e.key === "ArrowLeft" && at > 0) { at--; renderSlide(); } });
+  document.addEventListener("click", function(e){
+    var t = e.target.closest ? e.target.closest("[data-open]") : null; if (!t) return;
+    e.preventDefault(); last = t;
+    var p = t.getAttribute("data-open").split(":");
+    if (p[0] === "ig" || p[0] === "li") openPost(p[1]);
+    else if (p[0] === "car") openSlides(slidesC(p[1]), 0, C[p[1]][1], "LinkedIn carousel · " + C[p[1]][2]);
+    else if (p[0] === "img") { var g = G[p[1]]; openSlides(slidesG(p[1]), (parseInt(p[2], 10) || 1) - 1, g.title, g.fmt); }
+  });
+  document.getElementById("mClose").addEventListener("click", close);
+  document.getElementById("modalInner").addEventListener("click", function(e){ if (e.target === this) close(); });
+  dlg.addEventListener("cancel", function(e){ e.preventDefault(); close(); });
+
+  var copyBtn = document.getElementById("copyMail");
+  copyBtn.addEventListener("click", function(){
+    var el = document.getElementById("mailText");
+    function sel(){ var r = document.createRange(); r.selectNodeContents(el); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); copyBtn.textContent = "Selected"; }
+    try { navigator.clipboard.writeText(el.textContent).then(function(){ copyBtn.textContent = "Copied"; setTimeout(function(){ copyBtn.textContent = "Copy"; }, 1600); }, sel); } catch (err) { sel(); }
+  });
+})();
+</script>
+</body>
+</html>
